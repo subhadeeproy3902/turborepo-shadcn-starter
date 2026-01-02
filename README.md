@@ -3,9 +3,9 @@
 This is Turborepo starter with shadcn/ui pre-configured.
 
 > [!NOTE]
-> This example uses `pnpm` as package manager.
+> This example uses `bun` as package manager.
 
-[bun version](https://github.com/subhadeeproy3902/turborepo-shadcn-starter/tree/bun)
+[pnpm version](https://github.com/subhadeeproy3902/turborepo-shadcn-starter/tree/main)
 
 ## Using this example
 
@@ -19,7 +19,7 @@ Install dependencies:
 
 ```sh
 cd turborepo-shadcn-starter
-pnpm install
+bun install
 ```
 
 ### Add ui components
@@ -27,7 +27,7 @@ pnpm install
 Use the pre-made script:
 
 ```sh
-pnpm ui add <component-name>
+bun ui add <component-name>
 ```
 
 > This works just like the `shadcn/ui` CLI.
@@ -37,7 +37,7 @@ pnpm ui add <component-name>
 Turborepo offer a simple command to add a new app:
 
 ```sh
-pnpm turbo gen workspace --name <app-name>
+bun turbo gen workspace --name <app-name>
 ```
 
 This will create a new empty app in the `apps` directory.
@@ -45,18 +45,18 @@ This will create a new empty app in the `apps` directory.
 If you want, you can copy an existing app with:
 
 ```sh
-pnpm turbo gen workspace --name <app-name> --copy
+bun turbo gen workspace --name <app-name> --copy
 ```
 
 > [!NOTE]
-> Remember to run `pnpm install` after copying an app.
+> Remember to run `bun install` after copying an app.
 
 ### Add a NPM package to any workspace
 
 If you want to add an `npm package` to any `apps` or `packages` workspace, then run the command:
 
 ```bash
-pnpm -F <apps/packages-name> add <npm-package-name>
+bun -F <apps/packages-name> add <npm-package-name>
 ```
 
 ## What's inside?
@@ -86,7 +86,7 @@ To build all apps and packages, run the following command:
 
 ```sh
 cd turborepo-shadcn-starter
-pnpm build
+bun build
 ```
 
 ### Develop
@@ -95,7 +95,7 @@ To develop all apps and packages, run the following command:
 
 ```sh
 cd turborepo-shadcn-starter
-pnpm dev
+bun dev
 ```
 
 ### Remote Caching
